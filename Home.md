@@ -1,1 +1,1 @@
-Welcome to the Domination-4 wiki!
+Приветствуем на Domination-4 wiki!
